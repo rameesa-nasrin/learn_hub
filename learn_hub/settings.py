@@ -13,16 +13,26 @@ https://docs.djangoproject.com/en/6.1/ref/settings/
 from pathlib import Path
 import os
 from dotenv import load_dotenv
+<<<<<<< HEAD
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
 load_dotenv(BASE_DIR / '.env')
+=======
+
+# Build paths inside the project like this: BASE_DIR / 'subdir'.
+BASE_DIR = Path(__file__).resolve().parent.parent
+>>>>>>> 243e14044dd6d92e6d23979bd984419005034e36
 
 
 # Quick-start development settings - unsuitable for production
 # See https://docs.djangoproject.com/en/6.1/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
+<<<<<<< HEAD
 SECRET_KEY = os.getenv('SECRET_KEY')
+=======
+SECRET_KEY =os.getenv('SECRET_KEY')
+>>>>>>> 243e14044dd6d92e6d23979bd984419005034e36
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
@@ -39,6 +49,7 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+<<<<<<< HEAD
     'rest_framework',
     'learn_hub',
     'accounts',
@@ -47,6 +58,9 @@ INSTALLED_APPS = [
     'module',
     'lesson',
     'enrollment',
+=======
+    'accounts'
+>>>>>>> 243e14044dd6d92e6d23979bd984419005034e36
 ]
 
 MIDDLEWARE = [
@@ -82,6 +96,7 @@ WSGI_APPLICATION = 'learn_hub.wsgi.application'
 # Database
 # https://docs.djangoproject.com/en/6.1/ref/settings/#databases
 
+<<<<<<< HEAD
 
 DATABASES = {
     'default': {
@@ -91,10 +106,25 @@ DATABASES = {
         'PASSWORD':os.getenv('PASSWORD'),   # Your MySQL password
         'HOST': 'localhost',            # Use '127.0.0.1' or the server's IP address
         'PORT': '3306',                 # Default MySQL port
+=======
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.mysql',
+        'NAME': 'code_pilot_db',        # The name of your database
+        'USER': 'root',                # Your MySQL username
+        'PASSWORD':os.getenv('PASSWORD'),    # Your MySQL password
+        'HOST': 'localhost',            # Use '127.0.0.1' or the server's IP address
+        'PORT': '3306',                 # Default MySQL port
+        
+>>>>>>> 243e14044dd6d92e6d23979bd984419005034e36
     }
 }
 
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> 243e14044dd6d92e6d23979bd984419005034e36
 # DATABASES = {
 #     'default': {
 #         'ENGINE': 'django.db.backends.sqlite3',
@@ -148,8 +178,11 @@ MAILERS = {
         'BACKEND': 'django.core.mail.backends.console.EmailBackend',
     },
 }
+<<<<<<< HEAD
 
 
 AUTH_USER_MODEL="accounts.User"
 
 
+=======
+>>>>>>> 243e14044dd6d92e6d23979bd984419005034e36

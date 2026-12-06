@@ -1,8 +1,13 @@
 from rest_framework.serializers import ModelSerializer
+<<<<<<< HEAD
 from rest_framework import serializers
 
 from accounts.models import User,StudentProfile,TrainerProfile
 
+=======
+
+from accounts.models import User
+>>>>>>> 243e14044dd6d92e6d23979bd984419005034e36
 
 class UserSerializer(ModelSerializer):
 
@@ -10,6 +15,7 @@ class UserSerializer(ModelSerializer):
 
         model = User
 
+<<<<<<< HEAD
         fields = ["id","username","email","password","phone","role"]
 
     
@@ -34,3 +40,8 @@ class TrainerProfileSerializer(ModelSerializer):
         fields = "__all__"
 
         read_only_fields = ["id","trainer"]
+=======
+        fields = ["id","username","password","email","password","phone","role"]
+
+        
+>>>>>>> 243e14044dd6d92e6d23979bd984419005034e36
