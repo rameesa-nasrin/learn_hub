@@ -1,0 +1,319 @@
+#api call to create admin
+POST http://127.0.0.1:8000/accounts/admin/
+Content-Type: application/json
+
+{
+ "username":"admin",
+ "email":"admin@gmail.com",
+ "phone":"994320859216" ,
+ "password":"admin@123"
+}
+
+
+#api call to create student
+###
+POST http://127.0.0.1:8000/accounts/student/
+Content-Type: application/json
+
+{
+ "username":"student3",
+ "email":"student3@gmail.com",
+ "phone":"776218125345",
+ "password":"student@123"
+}
+
+#student1:student@123
+
+
+#api call for creating trainer
+###
+POST http://127.0.0.1:8000/accounts/trainer/
+Content-Type: application/json
+
+{
+ "username":"trainer2",
+ "email":"trainer2@gmail.com",
+ "phone":"991913804597",
+ "password":"trainer2@123"
+}
+
+
+#api call to get jwt token
+###
+POST http://127.0.0.1:8000/accounts/jwt/token/
+Content-Type: application/json
+
+{
+"username":"trainer2",
+ "email":"trainer2@gmail.com",
+ "phone":"991913804597",
+ "password":"trainer2@123"
+}
+
+#api call for refreshing a token
+###
+POST http://127.0.0.1:8000/accounts/jwt/token/refresh/
+Content-Type: application/json
+
+{
+    "refresh": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NTYzMTU3NCwiaWF0IjoxNzk1NTQ1MTc0LCJqdGkiOiIwNWQyMzE0MzVkNWI0M2IzOTE0NjA3MmE3YzE4NDU2ZCIsInVzZXJfaWQiOiI1In0.NHtID843jAgDdF9IKyGZp8m1j4odgcTEl5v5cdNuN8A"
+}
+
+
+#api call for completing student profile
+###
+PUT http://127.0.0.1:8000/accounts/student/profile/complete/
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk1NTk4MzMxLCJpYXQiOjE3OTU1OTgwMzEsImp0aSI6ImI1YzBlMmFlNDk5ODQwZDliM2QyNTU2OWMwYjE2YzJjIiwidXNlcl9pZCI6IjIifQ.QL8_781tyrkQbmw4KgnN3Z13wPXmeuSoFaMRwtPltlo
+
+ {
+ "skills":"html,css,javascript",
+ "qualification":"b tech",
+ "passout_year":"2022",
+ "github_url":"https://github.com/student1",
+ "linkedin_url":"https://linkedin.com/student1"
+}
+
+
+#api call for updating trainer profile
+###
+PUT http://127.0.0.1:8000/accounts/trainer/profile/complete/
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk1NjAwNDcyLCJpYXQiOjE3OTU2MDAxNzIsImp0aSI6ImRmMTY2MTA4MDkyMjQzYjE5Y2VkZDljMDZkMzczOTc2IiwidXNlcl9pZCI6IjUifQ.fj3UoTURNZf5dd2UtAT_MQirh-_Fxcjja3yZ3BMKbaY
+
+{    "qualification":"btech",
+    "experience":"2 years",
+    "trainer":"trainer1"
+}
+
+
+#api call for fetching student profile
+###
+GET http://127.0.0.1:8000/accounts/student/me/
+Accept: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk1NTk5NTgyLCJpYXQiOjE3OTU1OTkyODIsImp0aSI6IjdhY2QzYTBiNmU2ZDQ2ZmJhMjM2ZjFiNjkxNTg3ZjFmIiwidXNlcl9pZCI6IjIifQ.EDfO-3FV1TdbOTkPjBQPtfm4hadJLhHiga3vByxq2cA
+
+
+#api call for fetching trainer profile 
+###
+GET http://127.0.0.1:8000/accounts/trainer/me/
+Accept: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk1NjgxMTY2LCJpYXQiOjE3OTU2ODA4NjYsImp0aSI6ImM0YzEyZTg0NDAwZDQxNWNiOTI2MWFhYmYzNjNjNWY0IiwidXNlcl9pZCI6IjUifQ.a1YPDm6rWSU-4GHhqya9gyN2jLa29Hh8IL7BVKTexbw
+
+
+
+
+#api call for token
+###
+POST http://127.0.0.1:8000/token/
+Content-Type: application/json
+
+{
+ "username":"student2",
+ "password":"student@123"
+}
+
+
+
+
+
+#  ===========  COURSE API CALLS   ==============
+
+
+
+#api call for creating course
+###
+POST http://127.0.0.1:8000/course/add/
+Content-Type: application/json
+Authorization:Token 152533c915aa7b36fdbbc519225d5ac383ac414f
+
+{
+    "title":"",
+    "description":"learn python and django basics",
+    "duration":"6 month",
+    "course_level":"beginner",
+    "course_status":"published"
+
+}
+
+
+#api call for listing course
+###
+GET http://127.0.0.1:8000/course/list/
+Accept: application/json
+Authorization: Basic student1:student@123
+
+
+#api call for retrieving course
+###
+GET http://127.0.0.1:8000/course/id/4/
+Accept: application/json
+Authorization: Token 152533c915aa7b36fdbbc519225d5ac383ac414f
+
+
+#api call for updating course
+###
+PUT http://127.0.0.1:8000/course/id/3/
+Content-Type: application/json
+Authorization: Token 152533c915aa7b36fdbbc519225d5ac383ac414f
+
+{
+    "title":"React Js",
+    "description":"learn components,props,state,hooks and api integration.",
+    "duration":"4 month",
+    "course_level":"Intermediate",
+    "course_status":"draft"
+}
+
+
+#api call for deleting course
+###
+DELETE http://127.0.0.1:8000/course/id/3/
+Accept: application/json
+
+
+
+
+
+
+#  ============  MODULE  API  CALLS   =========
+
+
+
+# api call for create module
+###
+POST http://127.0.0.1:8000/module/add/3/
+Content-Type: application/json
+Authorization: Token 152533c915aa7b36fdbbc519225d5ac383ac414f
+
+{
+  "title": "React Fundamentals",
+  "description": "Learn React Basics,JSX,components,props,state & events"
+}
+
+
+#api call for retrieving module
+###
+GET http://127.0.0.1:8000/module/get/1/
+Accept: application/json
+Authorization: Token 1ece61c60820036bf195d0ea6c38699da9e8ede7
+
+
+#api call for  updating module
+###
+PUT http://127.0.0.1:8000/module/update/5/
+Content-Type: application/json
+Authorization: Token 152533c915aa7b36fdbbc519225d5ac383ac414f
+
+{
+  "title": "Python-Advanced concepts",
+  "description": "Explore exceptions,file handling,comprehensions & advanced python features."
+}
+
+
+#api call for deleting module
+###
+DELETE http://127.0.0.1:8000/module/delete/1/
+Authorization: Token 152533c915aa7b36fdbbc519225d5ac383ac414f
+
+
+
+
+
+#     ===========  LESSON API CALLS   ===========
+
+
+#api call for creating lesson
+###
+POST http://127.0.0.1:8000/lesson/add/7/
+Content-Type: application/json
+Authorization: Token 152533c915aa7b36fdbbc519225d5ac383ac414f
+
+{
+    "title":"Introduction to React",
+    "description":"Understand React,features and project setup",
+    "content":"What is React,features and project setup.",
+    "duration":"2 hr"
+}
+
+
+#api call for retrieving lesson
+###
+GET http://127.0.0.1:8000/lesson/get/1/
+Accept: application/json
+Authorization: Token 152533c915aa7b36fdbbc519225d5ac383ac414f
+
+
+#api call for updating lesson
+###
+PUT http://127.0.0.1:8000/lesson/update/1/
+Content-Type: application/json
+Authorization: Token 1ece61c60820036bf195d0ea6c38699da9e8ede7
+
+{
+    "title":"Introduction to Python",
+    "description":"Python Features,applications & installation",
+    "content":"getting started with python",
+    "duration":"1 hr"
+}
+
+
+#api call for deleting lesson
+###
+DELETE http://127.0.0.1:8000/lesson/delete/1/
+Accept: application/json
+
+
+
+
+
+
+
+#  ========== ENROLLMENT API CALLS   ===========
+
+
+
+# api call for enrolling in course
+###
+POST http://127.0.0.1:8000/enrollments/enroll/
+Content-Type: application/json
+Authorization: Token f45caa39be1868c575d72331e365fac6bfd285e9
+
+{
+    "course":3
+}
+
+
+#api call for listing enrollments
+###
+GET http://127.0.0.1:8000/enrollments/all
+Accept: application/json
+Authorization: Token 066e354789171dd9bce19b69eab6589b84f4ba0d
+
+
+#api call for retrieving enrollment
+###
+GET http://127.0.0.1:8000/enrollments/list/2/
+Accept: application/json
+Authorization: Token 152533c915aa7b36fdbbc519225d5ac383ac414f
+
+
+#api call for updating enrollment
+###
+PUT http://127.0.0.1:8000/enrollments/update/2/
+Content-Type: application/json
+Authorization: Token 066e354789171dd9bce19b69eab6589b84f4ba0d 
+
+{
+    
+    "status": "approved",
+    "course":1
+   
+}
+
+
+#api call for deleting enrollment
+###
+DELETE http://127.0.0.1:8000/enrollments/delete/1/
+Accept: application/json
+Authorization: Token 066e354789171dd9bce19b69eab6589b84f4ba0d
