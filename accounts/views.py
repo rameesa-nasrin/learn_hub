@@ -1,6 +1,6 @@
 from django.shortcuts import render
 
-<<<<<<< HEAD
+
 from rest_framework.views import APIView
 from rest_framework.response import Response
 from rest_framework import authentication,permissions
@@ -162,6 +162,4 @@ class TrainerProfileDetailView(APIView):
         serializer_instance = TrainerProfileSerializer(instance)
     
         return Response(data=serializer_instance.data)
-=======
-# Create your views here.
->>>>>>> 243e14044dd6d92e6d23979bd984419005034e36
+
